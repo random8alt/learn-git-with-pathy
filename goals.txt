@@ -1,0 +1,5 @@
+Things I Learnd By Pathy:
+1.How to control my computer using command line.
+2.The differince between Git and GitHub.
+3.How to start a project and link it to Git and GitHub.
+4.How to share a project on GitHub.
